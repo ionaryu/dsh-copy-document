@@ -1,0 +1,61 @@
+{
+  "name": "dsh-copy-document",
+  "version": "0.1.0",
+  "description": "Adds a whole-document copy button to the sidebar editor header, right of Save",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ionaryu/dsh-copy-document.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ionaryu/dsh-copy-document/issues"
+  },
+  "homepage": "https://github.com/ionaryu/dsh-copy-document#readme",
+  "author": "SwinT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "dsh-better-sidebar",
+    "clipboard",
+    "copy"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
