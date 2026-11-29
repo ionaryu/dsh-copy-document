@@ -1,0 +1,4 @@
+# pnpm 11 blocks dependencies that ship an install script until it is reviewed
+# here. esbuild ships a native binary, so its script genuinely has to run.
+allowBuilds:
+  esbuild: true
