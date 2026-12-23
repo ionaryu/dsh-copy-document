@@ -8,7 +8,9 @@ It reads through `dsh-better-sidebar`'s own `/sidebar/api/fs.read` route (and pa
 
 ## Requirements
 
+- DeepSeek Harness 0.3.0-rc.1+ or 0.4.0-alpha.1+, below 0.5.0 (`engines.dsh`).
 - DeepSeek Harness with the **`dsh-better-sidebar`** plugin mounted (the editor header this button joins belongs to it). Without that plugin there is no header and the button never appears.
+- A **`dsh-better-sidebar`** release compatible with that DSH version: its own `engines.dsh` is checked independently.
 - A secure browser context for the async Clipboard API; any modern build of the Web GUI qualifies on `localhost`.
 
 ## Install
@@ -56,7 +58,7 @@ The button is placed right of **Save**. Documents the editor shows read-only (ab
 
 - **The clipboard gets the file on disk, not the editor buffer.** An unsaved draft is not copied; save first (`Ctrl/Cmd+S`) and copy afterwards.
 - **Binary documents have nothing to copy.** Images, PDFs, and office documents report *Not a text document*.
-- **Placement is DOM-based.** `dsh-better-sidebar` exposes tab and file-viewer registration only, with no toolbar extension point, so this plugin attaches to the rendered header (recognised by its path input and file-tree toggle) and re-attaches after every re-render. A future release that changes that header's structure can drop the button; nothing else in the editor is touched.
+- **Placement is DOM-based.** This plugin attaches to `dsh-better-sidebar`'s rendered editor header (recognised by its path input and file-tree toggle) and re-attaches after every re-render. Newer sidebar releases also offer a tab-action registration point, which this version does not use. A sidebar release that changes the header's structure can drop the button; nothing else in the editor is touched.
 - **One active session.** The read is scoped to the sidebar's active session, which is the session whose file the visible editor belongs to.
 
 ## Development
