@@ -8,7 +8,7 @@ It reads through `dsh-better-sidebar`'s own `/sidebar/api/fs.read` route (and pa
 
 ## Requirements
 
-- DeepSeek Harness 0.3.0-rc.1+ or 0.4.0-alpha.1+, below 0.5.0 (`engines.dsh`), verified through 0.4.0-alpha.2.
+- DeepSeek Harness 0.3.0-rc.1+ or 0.4.0-alpha.1+, below 0.5.0 (`engines.dsh`), verified through 0.4.0-rc.1.
 - DeepSeek Harness with the **`dsh-better-sidebar`** plugin mounted (the editor header this button joins belongs to it). Without that plugin there is no header and the button never appears.
 - A **`dsh-better-sidebar`** release compatible with that DSH version: its own `engines.dsh` is checked independently.
 - A secure browser context for the async Clipboard API; any modern build of the Web GUI qualifies on `localhost`.
